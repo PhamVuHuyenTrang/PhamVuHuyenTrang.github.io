@@ -29,15 +29,17 @@ Minh Le, An Nguyen\*, Huy Nguyen\*, Trang Nguyen\*, __Trang Pham\*__, Linh Van N
 
 ## Preprints
 
-**[R.1]** [The Statistical Geometry of Latent Recovery in Hidden Markov Models](https://arxiv.org/abs/2611.00680). Under review, 2026. <br/>
+**[R.1]** [Latent Recovery in High-Dimensional Gaussian Mixtures: Sparsity and Separation](https://arxiv.org/abs/2612.08610). Under review, 2026. <br/>
+__Trang Pham__, Alessandro Rinaldo, Nhat Ho <br/>
+
+**[R.2]** [The Statistical Geometry of Latent Recovery in Hidden Markov Models](https://arxiv.org/abs/2611.00680). Under review, 2026. <br/>
 __Trang Pham\*__, Dung Le\*, Alessandro Rinaldo, Nhat Ho <br/>
 
-**[R.2]** [Weak Limits of Parameter Estimation in Strongly Identifiable Mixture Models](https://arxiv.org/abs/2610.25857). Under review, 2026. <br/>
+**[R.3]** [Weak Limits of Parameter Estimation in Strongly Identifiable Mixture Models](https://arxiv.org/abs/2610.25857). Under review, 2026. <br/>
 Dung Le, __Trang Pham__, Alessandro Rinaldo, Nhat Ho <br/>
 
-**[R.3]** [Characterizing Heterogeneous Rates in Finite Mixture Estimation via Partial Optimal Transport](https://arxiv.org/abs/2609.16622). Under review, 2026. <br/>
+**[R.4]** [Characterizing Heterogeneous Rates in Finite Mixture Estimation via Partial Optimal Transport](https://arxiv.org/abs/2609.16622). Under review, 2026. <br/>
 Dung Le\*, Huy Nguyen\*, __Trang Pham__, Alessandro Rinaldo, Nhat Ho <br/>
 
-**[R.4]** [Improving Minimax Estimation Rates for Contaminated Mixture of Multinomial Logistic Experts via Expert Heterogeneity](https://arxiv.org/abs/2602.00939). Under review, 2026. <br/>
+**[R.5]** [Improving Minimax Estimation Rates for Contaminated Mixture of Multinomial Logistic Experts via Expert Heterogeneity](https://arxiv.org/abs/2602.00939). Under review, 2026. <br/>
 Fanqi Yan\*, Dung Le\*, __Trang Pham__, Huy Nguyen, Nhat Ho <br/>
-
